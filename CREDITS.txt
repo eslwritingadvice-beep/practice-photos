@@ -1,0 +1,6 @@
+Practice photo credits (all altered to add faults)
+coffee: Rachel Michetti, CC0
+cat: Stefan van der Walt, CC0
+rocket: SpaceX, public domain
+tower (china) and flower: sample images distributed with scikit-learn, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+  Flickr users danielbuechele and vultilion
